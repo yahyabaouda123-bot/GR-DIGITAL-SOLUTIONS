@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GR Digital Solutions: páginas web, aplicaciones de gestión, automatización e integración de inteligencia artificial para negocios.">
+  <meta name="theme-color" content="#101b2d">
+  <title>GR Digital Solutions | Tecnología que impulsa negocios</title>
+  <style>
+    :root{--navy:#101b2d;--navy2:#16263d;--blue:#3478c8;--cyan:#62c7e8;--ink:#172337;--muted:#64748b;--line:#e4eaf1;--bg:#f6f8fb;--white:#fff;--radius:20px;--shadow:0 18px 50px rgba(16,27,45,.10)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}a{color:inherit;text-decoration:none}button{font:inherit}
+    .wrap{width:min(1120px,calc(100% - 40px));margin:auto}.topbar{position:sticky;top:0;z-index:20;background:rgba(16,27,45,.96);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.1)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px;color:#fff}.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.04em}.brandmark{width:39px;height:39px;border-radius:12px;background:linear-gradient(135deg,var(--blue),var(--cyan));display:grid;place-items:center;color:#fff;font-weight:900;font-size:19px;box-shadow:0 8px 24px rgba(52,120,200,.35)}.brand small{display:block;color:#aab8ca;font-size:10px;letter-spacing:.2em;font-weight:600}.links{display:flex;align-items:center;gap:26px;font-size:14px;color:#d4deea}.links a:hover{color:var(--cyan)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 19px;border-radius:11px;font-weight:700;font-size:14px;transition:.2s ease}.nav-cta,.btn.primary{background:var(--blue);color:#fff;box-shadow:0 8px 22px rgba(52,120,200,.22)}.nav-cta:hover,.btn.primary:hover{background:#2868b4;transform:translateY(-2px)}.menu{display:none;background:none;border:1px solid #53647b;color:#fff;border-radius:9px;padding:8px 11px}
+    .hero{position:relative;overflow:hidden;background:radial-gradient(circle at 82% 25%,rgba(98,199,232,.18),transparent 28%),linear-gradient(125deg,#101b2d 0%,#172b46 65%,#1d3d5d 100%);color:#fff;padding:104px 0 110px}.hero:after{content:"";position:absolute;width:480px;height:480px;border:1px solid rgba(98,199,232,.16);border-radius:50%;right:-120px;top:-180px;box-shadow:0 0 0 45px rgba(98,199,232,.035),0 0 0 90px rgba(98,199,232,.025)}.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:55px;position:relative;z-index:1}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:#8bdcf2;font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}.eyebrow:before{content:"";width:24px;height:2px;background:var(--cyan)}h1{font-size:clamp(42px,6vw,68px);line-height:1.06;letter-spacing:-.045em;margin:20px 0}.hero h1 span{color:#7bd4ed}.hero p{color:#c4d1df;font-size:18px;max-width:620px;margin:0 0 30px}.actions{display:flex;gap:13px;flex-wrap:wrap}.btn.secondary{border:1px solid rgba(255,255,255,.28);color:#fff}.btn.secondary:hover{background:rgba(255,255,255,.08)}.hero-note{margin-top:24px;color:#91a5ba;font-size:12px}
+    .visual{min-height:330px;display:grid;place-items:center;position:relative}.orbit{width:270px;height:270px;border:1px solid rgba(123,212,237,.4);border-radius:50%;display:grid;place-items:center;position:relative;box-shadow:0 0 70px rgba(52,120,200,.16),inset 0 0 55px rgba(98,199,232,.08);animation:float 6s ease-in-out infinite}.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid rgba(123,212,237,.22);border-radius:50%;inset:25px}.orbit:after{inset:-22px;border-style:dashed;animation:spin 35s linear infinite}.core{width:130px;height:130px;border-radius:38px;transform:rotate(45deg);background:linear-gradient(135deg,#4a9bd7,#1b4e83 55%,#6bd4e9);box-shadow:0 0 55px rgba(98,199,232,.45),inset 7px 7px 18px rgba(255,255,255,.28),inset -10px -12px 25px rgba(9,30,57,.45);display:grid;place-items:center}.core span{transform:rotate(-45deg);font-size:42px;font-weight:900;color:#fff;text-shadow:0 3px 15px rgba(0,0,0,.2)}.float-card{position:absolute;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(10px);border-radius:12px;padding:11px 15px;color:#e8f4fc;font-size:12px;box-shadow:0 12px 30px rgba(0,0,0,.15)}.fc1{top:32px;right:0}.fc2{bottom:38px;left:-4px}@keyframes spin{to{transform:rotate(360deg)}}@keyframes float{50%{transform:translateY(-10px)}}
+    section{padding:86px 0}.section-head{text-align:center;max-width:690px;margin:0 auto 44px}.kicker{color:var(--blue);font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}.section-head h2{font-size:clamp(30px,4vw,42px);line-height:1.15;letter-spacing:-.035em;margin:12px 0}.section-head p{color:var(--muted);margin:0;font-size:16px}
+    .services{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.service{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 22px;box-shadow:0 7px 24px rgba(16,27,45,.035);transition:.22s}.service:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c8d9ed}.ico{width:48px;height:48px;border-radius:14px;background:#eaf3fc;color:var(--blue);display:grid;place-items:center;font-size:22px;margin-bottom:20px}.service h3{margin:0 0 9px;font-size:18px}.service p{color:var(--muted);font-size:14px;margin:0}
+    .about{background:#fff}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center}.about h2{font-size:clamp(30px,4vw,42px);line-height:1.15;letter-spacing:-.035em;margin:12px 0 18px}.about p{color:var(--muted)}.ticks{display:grid;gap:13px;margin:25px 0 0;padding:0;list-style:none}.ticks li{display:flex;gap:11px;align-items:flex-start;font-weight:650;font-size:14px}.check{flex:0 0 22px;height:22px;border-radius:50%;display:grid;place-items:center;background:#e7f5f8;color:#1683a2;font-size:13px}.panel{background:linear-gradient(145deg,#13243b,#1d3d5d);color:#fff;padding:34px;border-radius:24px;box-shadow:var(--shadow);position:relative;overflow:hidden}.panel:after{content:"";position:absolute;width:220px;height:220px;border:1px solid rgba(98,199,232,.2);border-radius:50%;right:-80px;bottom:-120px;box-shadow:0 0 0 30px rgba(98,199,232,.04),0 0 0 60px rgba(98,199,232,.03)}.panel h3{font-size:24px;margin:0 0 10px;position:relative;z-index:1}.panel p{color:#b9c9d9;position:relative;z-index:1}.statgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:25px;position:relative;z-index:1}.stat{padding:16px;border:1px solid rgba(255,255,255,.13);border-radius:13px;background:rgba(255,255,255,.05)}.stat strong{display:block;color:#8bdcf2;font-size:19px}.stat span{font-size:12px;color:#c3d1df}
+    .process{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{padding:25px;border:1px solid var(--line);border-radius:17px;background:#fff}.num{font-size:12px;color:var(--blue);font-weight:900;letter-spacing:.12em}.step h3{margin:9px 0 6px;font-size:18px}.step p{margin:0;color:var(--muted);font-size:14px}
+    .contact{background:linear-gradient(125deg,#101b2d,#1c3a59);color:#fff;text-align:center;padding:78px 0}.contact h2{font-size:clamp(30px,4vw,44px);line-height:1.12;margin:12px auto;max-width:700px;letter-spacing:-.035em}.contact p{color:#c3d1df;max-width:620px;margin:0 auto 26px}.contact .eyebrow{justify-content:center}.contact .eyebrow:after{content:"";width:24px;height:2px;background:var(--cyan)}.contact .btn{background:#fff;color:var(--navy)}.contact .btn:hover{transform:translateY(-2px);background:#eaf5fb}
+    footer{background:#0b1422;color:#aab8c8;padding:26px 0;font-size:12px}.foot{display:flex;justify-content:space-between;gap:18px;align-items:center;flex-wrap:wrap}.foot strong{color:#fff;letter-spacing:.08em}.foot a:hover{color:#fff}
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}.reveal.visible{opacity:1;transform:none}
+    @media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:20px}.visual{min-height:280px}.services{grid-template-columns:repeat(2,1fr)}.about-grid{gap:30px}.links{gap:15px}}
+    @media(max-width:650px){.wrap{width:min(100% - 30px,1120px)}.nav{height:68px}.menu{display:block}.links{display:none;position:absolute;top:68px;left:0;right:0;padding:18px 22px 22px;background:#101b2d;flex-direction:column;align-items:stretch;border-top:1px solid rgba(255,255,255,.1)}.links.open{display:flex}.links a{padding:7px 0}.nav-cta{display:none}.hero{padding:72px 0 65px}.hero p{font-size:16px}.visual{min-height:245px}.orbit{width:220px;height:220px}.core{width:105px;height:105px}.core span{font-size:34px}.fc1{right:-2px;top:12px}.fc2{left:-2px;bottom:15px}section{padding:66px 0}.services{grid-template-columns:1fr}.about-grid{grid-template-columns:1fr}.process{grid-template-columns:1fr}.statgrid{grid-template-columns:1fr 1fr}.foot{align-items:flex-start;flex-direction:column}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap nav">
+      <a class="brand" href="#inicio" aria-label="GR Digital Solutions, inicio">
+        <span class="brandmark">GR</span><span>GR DIGITAL SOLUTIONS<small>TECNOLOGÍA QUE IMPULSA NEGOCIOS</small></span>
+      </a>
+      <button class="menu" id="menuButton" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <nav class="links" id="navLinks" aria-label="Navegación principal">
+        <a href="#servicios">Servicios</a><a href="#nosotros">Nosotros</a><a href="#proceso">Cómo trabajamos</a><a href="#contacto">Contacto</a>
+      </nav>
+      <a class="nav-cta" href="#contacto">Hablemos <span aria-hidden="true">→</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Soluciones digitales para empresas</div>
+          <h1>Tu negocio merece una tecnología <span>mejor.</span></h1>
+          <p>Diseñamos páginas web, herramientas digitales y automatizaciones que ayudan a los negocios a trabajar mejor, ahorrar tiempo y ofrecer una experiencia más profesional.</p>
+          <div class="actions">
+            <a class="btn primary" href="#contacto">Solicitar información <span aria-hidden="true">→</span></a>
+            <a class="btn secondary" href="#servicios">Descubrir servicios</a>
+          </div>
+          <div class="hero-note">Servicio online para negocios y profesionales de toda España.</div>
+        </div>
+        <div class="visual" aria-hidden="true">
+          <div class="orbit"><div class="core"><span>GR</span></div></div>
+          <div class="float-card fc1">✦ Diseño · Tecnología · Soluciones</div>
+          <div class="float-card fc2">● Ideas que se convierten en herramientas</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicios">
+      <div class="wrap">
+        <div class="section-head reveal"><div class="kicker">Qué hacemos</div><h2>Herramientas digitales para avanzar</h2><p>Soluciones prácticas y adaptadas a las necesidades de cada negocio, desde una presencia online clara hasta procesos más eficientes.</p></div>
+        <div class="services">
+          <article class="service reveal"><div class="ico">▣</div><h3>Páginas web</h3><p>Webs modernas, adaptadas a móviles y pensadas para presentar tus servicios y facilitar que tus clientes contacten contigo.</p></article>
+          <article class="service reveal"><div class="ico">▦</div><h3>Aplicaciones de gestión</h3><p>Herramientas a medida para organizar clientes, citas, tareas, inventario y operaciones habituales.</p></article>
+          <article class="service reveal"><div class="ico">✧</div><h3>Inteligencia artificial</h3><p>Integraciones y asistentes digitales que pueden ayudar a responder consultas y agilizar tareas repetitivas.</p></article>
+          <article class="service reveal"><div class="ico">⌁</div><h3>Automatización</h3><p>Conectamos tareas y procesos para reducir trabajo manual y mantener la información mejor organizada.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="nosotros">
+      <div class="wrap about-grid">
+        <div class="reveal">
+          <div class="kicker">GR Digital Solutions</div>
+          <h2>Tecnología útil, clara y pensada para tu día a día.</h2>
+          <p>Creemos que la tecnología debe resolver problemas reales. Por eso buscamos entender cómo trabaja cada negocio antes de proponer una solución digital.</p>
+          <ul class="ticks">
+            <li><span class="check">✓</span><span>Diseño claro y adaptado a distintos dispositivos.</span></li>
+            <li><span class="check">✓</span><span>Soluciones ajustadas al objetivo de cada proyecto.</span></li>
+            <li><span class="check">✓</span><span>Comunicación directa durante el desarrollo.</span></li>
+          </ul>
+        </div>
+        <div class="panel reveal">
+          <h3>Digitaliza tus procesos.</h3>
+          <p>Una presencia online profesional y las herramientas adecuadas pueden ayudarte a organizar mejor tu actividad y atender a tus clientes.</p>
+          <div class="statgrid">
+            <div class="stat"><strong>Web</strong><span>Presencia profesional</span></div>
+            <div class="stat"><strong>Apps</strong><span>Gestión a medida</span></div>
+            <div class="stat"><strong>IA</strong><span>Asistencia inteligente</span></div>
+            <div class="stat"><strong>Flujos</strong><span>Procesos conectados</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="proceso">
+      <div class="wrap">
+        <div class="section-head reveal"><div class="kicker">Nuestro método</div><h2>De la idea a la solución</h2><p>Un proceso sencillo para definir lo que necesitas y construirlo con objetivos claros.</p></div>
+        <div class="process">
+          <article class="step reveal"><div class="num">01 / ESCUCHAR</div><h3>Conocemos tu necesidad</h3><p>Hablamos sobre tu negocio, tus objetivos y las tareas que quieres mejorar.</p></article>
+          <article class="step reveal"><div class="num">02 / PROPONER</div><h3>Definimos el proyecto</h3><p>Preparamos una propuesta con el alcance, las funciones y los siguientes pasos.</p></article>
+          <article class="step reveal"><div class="num">03 / DESARROLLAR</div><h3>Construimos la solución</h3><p>Desarrollamos, revisamos y presentamos el resultado para que puedas probarlo.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contacto">
+      <div class="wrap reveal">
+        <div class="eyebrow">Hablemos de tu proyecto</div>
+        <h2>¿Listo para dar el siguiente paso?</h2>
+        <p>Cuéntanos qué necesita tu negocio. Escríbenos y podremos hablar sobre una posible solución digital.</p>
+        <a class="btn" href="mailto:yahyabaouda123@gmail.com?subject=Consulta%20-%20GR%20Digital%20Solutions&body=Hola%2C%20me%20gustar%C3%ADa%20informaci%C3%B3n%20sobre%20vuestros%20servicios.">Enviar un correo <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot"><div><strong>GR DIGITAL SOLUTIONS</strong><div>© <span id="year"></span> · Tecnología que impulsa negocios.</div></div><div><a href="#inicio">Volver arriba ↑</a></div></div>
+  </footer>
+
+  <script>
+    const menuButton = document.getElementById('menuButton');
+    const navLinks = document.getElementById('navLinks');
+    menuButton.addEventListener('click', () => {
+      const opened = navLinks.classList.toggle('open');
+      menuButton.setAttribute('aria-expanded', String(opened));
+    });
+    navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      navLinks.classList.remove('open');
+      menuButton.setAttribute('aria-expanded', 'false');
+    }));
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, {threshold: 0.12});
+    document.querySelectorAll('.reveal').forEach(element => observer.observe(element));
+  </script>
+</body>
+</html>
