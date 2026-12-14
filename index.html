@@ -18,6 +18,10 @@
     .about{background:#fff}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center}.about h2{font-size:clamp(30px,4vw,42px);line-height:1.15;letter-spacing:-.035em;margin:12px 0 18px}.about p{color:var(--muted)}.ticks{display:grid;gap:13px;margin:25px 0 0;padding:0;list-style:none}.ticks li{display:flex;gap:11px;align-items:flex-start;font-weight:650;font-size:14px}.check{flex:0 0 22px;height:22px;border-radius:50%;display:grid;place-items:center;background:#e7f5f8;color:#1683a2;font-size:13px}.panel{background:linear-gradient(145deg,#13243b,#1d3d5d);color:#fff;padding:34px;border-radius:24px;box-shadow:var(--shadow);position:relative;overflow:hidden}.panel:after{content:"";position:absolute;width:220px;height:220px;border:1px solid rgba(98,199,232,.2);border-radius:50%;right:-80px;bottom:-120px;box-shadow:0 0 0 30px rgba(98,199,232,.04),0 0 0 60px rgba(98,199,232,.03)}.panel h3{font-size:24px;margin:0 0 10px;position:relative;z-index:1}.panel p{color:#b9c9d9;position:relative;z-index:1}.statgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:25px;position:relative;z-index:1}.stat{padding:16px;border:1px solid rgba(255,255,255,.13);border-radius:13px;background:rgba(255,255,255,.05)}.stat strong{display:block;color:#8bdcf2;font-size:19px}.stat span{font-size:12px;color:#c3d1df}
     .process{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{padding:25px;border:1px solid var(--line);border-radius:17px;background:#fff}.num{font-size:12px;color:var(--blue);font-weight:900;letter-spacing:.12em}.step h3{margin:9px 0 6px;font-size:18px}.step p{margin:0;color:var(--muted);font-size:14px}
     .contact{background:linear-gradient(125deg,#101b2d,#1c3a59);color:#fff;text-align:center;padding:78px 0}.contact h2{font-size:clamp(30px,4vw,44px);line-height:1.12;margin:12px auto;max-width:700px;letter-spacing:-.035em}.contact p{color:#c3d1df;max-width:620px;margin:0 auto 26px}.contact .eyebrow{justify-content:center}.contact .eyebrow:after{content:"";width:24px;height:2px;background:var(--cyan)}.contact .btn{background:#fff;color:var(--navy)}.contact .btn:hover{transform:translateY(-2px);background:#eaf5fb}
+    .email-contact{display:flex;flex-direction:column;align-items:center;gap:7px;margin:28px auto 0;padding:19px 25px;max-width:440px;border:1px solid rgba(255,255,255,.22);border-radius:15px;background:rgba(255,255,255,.07)}
+    .email-label{font-size:10px;font-weight:800;letter-spacing:.18em;color:#9bdff1}
+    .email-address{font-size:clamp(17px,3vw,22px);font-weight:750;letter-spacing:.01em;color:#fff;user-select:all;overflow-wrap:anywhere}
+    .email-help{font-size:12px;color:#c3d1df}
     footer{background:#0b1422;color:#aab8c8;padding:26px 0;font-size:12px}.foot{display:flex;justify-content:space-between;gap:18px;align-items:center;flex-wrap:wrap}.foot strong{color:#fff;letter-spacing:.08em}.foot a:hover{color:#fff}
     .reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}.reveal.visible{opacity:1;transform:none}
     @media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:20px}.visual{min-height:280px}.services{grid-template-columns:repeat(2,1fr)}.about-grid{gap:30px}.links{gap:15px}}
@@ -113,7 +117,11 @@
         <div class="eyebrow">Hablemos de tu proyecto</div>
         <h2>¿Listo para dar el siguiente paso?</h2>
         <p>Cuéntanos qué necesita tu negocio. Escríbenos y podremos hablar sobre una posible solución digital.</p>
-        <a class="btn" href="mailto:yahyabaouda123@gmail.com?subject=Consulta%20-%20GR%20Digital%20Solutions&body=Hola%2C%20me%20gustar%C3%ADa%20informaci%C3%B3n%20sobre%20vuestros%20servicios.">Enviar un correo <span aria-hidden="true">↗</span></a>
+        <div class="email-contact" aria-label="Dirección de correo electrónico de contacto">
+          <span class="email-label">ESCRÍBENOS A</span>
+          <span class="email-address">yahyabaouda123@gmail.com</span>
+          <span class="email-help">Copia esta dirección y escríbenos directamente desde tu aplicación de correo.</span>
+        </div>
       </div>
     </section>
   </main>
